@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey there, I'm BrianKChase520 🧪
 
-<!--
-**BrianKChase520/BrianKChase520** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Curious developer, occasional writer. Backend developer.
 
-Here are some ideas to get you started:
+> Hi all 🍃 Site reliability engineer • Julia 🔧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Elixir, Lua, Haskell, Dart, Swift, C++, JavaScript.
+
+**What are you interested in?**
+Mostly automation, clean code and web performance.
+
+**What do you do outside of code?**
+Into fountain pens. Usually outside when the weather cooperates.
+
+**What do you do?**
+I'm a backend developer. Just a dev and a terminal. Based in Valencia Spain.
+
+**What are you working on right now?**
+Learning C++ and Bash; Around Valencia Spain; Exploring CLI design.
